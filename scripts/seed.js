@@ -15,7 +15,7 @@ const T = require('../src/lib/time');
 const { uuid, noAccent } = require('../src/lib/util');
 const { totals } = require('../src/services/orders');
 
-const EMAIL = process.env.SEED_EMAIL || 'quanly@bepphohue.example';
+const EMAIL = process.env.SEED_EMAIL || 'adminbepphohue@gmail.com';
 const PASSWORD = process.env.SEED_PASSWORD || 'Quanly2026';
 const ADMIN = 'Nguyễn Thị Lan';
 const TZ = config.timezone;
